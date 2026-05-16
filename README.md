@@ -13,21 +13,24 @@ Matplotlib
 Seaborn
 Scikit-learn
 
-Project Workflow
-       Data Preprocessing
-Removed unnecessary columns
-Handled missing values
-Converted text features into numerical format
-Encoded categorical variables
-Removed outliers using the IQR method
-Scaled features using MinMaxScaler
-       Models Implemented
-Linear Regression
-Decision Tree Regressor
-Random Forest Regressor
-        Evaluation Metrics
-R² Score
-Mean Squared Error (MSE)
+## Project Workflow
+
+### Data Preprocessing
+- Removed unnecessary columns  
+- Handled missing values  
+- Converted text features into numerical format  
+- Encoded categorical variables  
+- Removed outliers using IQR method  
+- Scaled features using MinMaxScaler  
+
+### Models Implemented
+- Linear Regression  
+- Decision Tree Regressor  
+- Random Forest Regressor  
+
+### Evaluation Metrics
+- R² Score  
+- Mean Squared Error (MSE)
 
 Results
     The Random Forest Regressor achieved the best performance with higher accuracy and lower prediction error compared to other models.
